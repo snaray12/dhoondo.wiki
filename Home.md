@@ -1,0 +1,2 @@
+Welcome to the dhoondo wiki!
+The dhoondo project is a pet project. The aim of the project is to develop a filesystem based search engine. The lucene 6.2.1 search engine is used for indexing and searching.
